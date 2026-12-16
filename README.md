@@ -19,6 +19,8 @@ My collection of Claude skills: reusable instructions and workflows I've built w
 | `commit` | `/commit` | Reads git changes and suggests a commit message (never commits/pushes) |
 | `grilling` | `/grilling` | Relentless questions to stress-test a plan or idea |
 | `grill-me` | `/grill-me` | Shortcut that starts a `/grilling` session |
+| `side-quest` | `/sq <task>` · `/sq list` · `/sq result` · `/sq drop` | Runs an off-topic task in a background agent and holds the result until I ask for it |
+| `side-question` | `/sqn <question>` | Short answer to an off-topic question, then straight back to the main topic |
 
 ## Install on another PC
 
